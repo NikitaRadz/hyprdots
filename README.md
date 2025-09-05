@@ -1,0 +1,2 @@
+# hyprdots
+Dotfiles for hyprland!
